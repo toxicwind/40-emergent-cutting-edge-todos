@@ -1,0 +1,3 @@
+*.zip
+19-realtime-sentiment-analyzer/lexicons/
+node_modules/
